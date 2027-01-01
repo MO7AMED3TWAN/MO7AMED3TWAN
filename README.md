@@ -1,91 +1,24 @@
-# 👋 السلام عليكم ورحمة الله وبركاتة
-<img align="right" src="https://komarev.com/ghpvc/?username=MO7AMED3TWAN" alt="Profile Views" />
+<p align="right" dir="rtl">السلام عليكم ورحمة الله وبركاته 👋</p>
 
-### Mohamed Atwan - AI Engineer @ Huawei Egypt
+# Mohamed Atwan
 
-**AI Engineer with 2 years experience**: **Agentic AI & LLMs, Deep Learning, NLP**. I build autonomous agents that extract insights and power intelligent, data-driven decisions.
+**AI & Cloud Solution Architect at Huawei Cloud** · Cairo, Egypt · Open to relocation
 
-Proven track record of leading a team to a **top 5 in the MTC-AIC2 AI Competition** by leveraging Deep Learning and advanced modeling techniques in Speech Recognition Systems. And leading another team to a **top 8 in the Huawei Spark Infinity North Africa 24 Competition** by leveraging AI techniques in our Supply Chain Solution that we introduced. 
+I help engineering teams decide where to run their AI models and web applications. We agree on performance targets, test the design with a real workload, and check what it will cost to run.
 
-𝗖𝘂𝗿𝗿𝗲𝗻𝘁𝗹𝘆, I serve as an 𝗔𝗜 𝗦𝗼𝗹𝘂𝘁𝗶𝗼𝗻 𝗔𝗿𝗰𝗵𝗶𝘁𝗲𝗰𝘁 𝗮𝘁 𝗛𝘂𝗮𝘄𝗲𝗶 𝗦𝗔 𝗧𝗲𝗮𝗺 & 𝗡𝗟𝗣 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿 𝗙𝗿𝗲𝗲𝗹𝗮𝗻𝗰𝗲𝗿 𝗮𝘁 𝗨𝗽𝘄𝗼𝗿𝗸, 𝗞𝗮𝗺𝘀𝗮𝘁 𝗮𝗻𝗱 𝗟𝗶𝗻𝗸𝗲𝗱𝗶𝗻, where I serve my leverage in 𝗗𝗮𝘁𝗮 𝗦𝗰𝗶𝗲𝗻𝗰𝗲 𝗮𝗻𝗱 𝗡𝗟𝗣 to lead impactful projects.
+[Portfolio](https://www.3twan.com/) · [CV](https://www.3twan.com/Mohamed_Atwan_Master_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/mo7amed3twan/) · [Email](mailto:Mo7amed3twan@gmail.com)
 
-𝗟𝗼𝗼𝗸𝗶𝗻𝗴 𝗳𝗼𝗿𝘄𝗮𝗿𝗱 𝘁𝗼 𝗯𝗲𝗶𝗻𝗴 𝗽𝗿𝗼𝗺𝗼𝘁𝗲𝗱 𝘁𝗼 𝗯𝗲𝗶𝗻𝗴 𝗮 𝗧𝗲𝗰𝗵𝗻𝗶𝗰𝗮𝗹 𝗧𝗲𝗮𝗺 𝗟𝗲𝗮𝗱𝗲𝗿 in the following years to help pass on my experience, actively participate, and lead my team to the greatest successes
+### At Huawei Cloud
 
-𝗗𝗼𝗻'𝘁 𝗠𝗶𝘀𝘀 𝗖𝗼𝗻𝗻𝗲𝗰𝘁𝗶𝗼𝗻 𝗮𝗻𝗱 𝗟𝗲𝘁'𝘀 𝗰𝗼𝗹𝗹𝗮𝗯𝗼𝗿𝗮𝘁𝗲 𝘁𝗼 𝗱𝗿𝗶𝘃𝗲 𝗶𝗻𝗻𝗼𝘃𝗮𝘁𝗶𝘃𝗲 𝗱𝗮𝘁𝗮 𝘀𝗼𝗹𝘂𝘁𝗶𝗼𝗻𝘀 𝗮𝗻𝗱 𝗮𝗱𝘃𝗮𝗻𝗰𝗲𝗺𝗲𝗻𝘁 𝗶𝗻 𝘁𝗲𝗰𝗵𝗻𝗼𝗹𝗼𝗴𝘆..
+- **AI agents** — Tested Huawei Cloud MaaS against the Anthropic API in a customer’s existing agent. The month-long trial processed about **450 million tokens** and helped secure a contract.
+- **Web infrastructure** — Built a proof of concept in **one week** using cloud servers, a managed database and a web application firewall. The customer moved the site into production on Huawei Cloud.
+- **Cloud costs** — Identified **30–40% potential savings** on selected workloads by reviewing resource sizing and pricing.
 
-<br>
-<br>
-<br>
+### Arabic NLP projects
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/mo7amed3twan" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="50" alt="LinkedIn" />
-  </a>
-  <a href="https://www.facebook.com/mo7amed3twan" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/facebook/default.svg" width="50" alt="Facebook" />
-  </a>
+| Project | What we built |
+| --- | --- |
+| [Arabic Hadith Assistant](https://github.com/MO7AMED3TWAN/Protofolio/tree/main/Graduation%20Project%20) | I led a team of seven building an Arabic Q&A assistant that shows the source passages behind its answers. We used GATE-AraBERT, LangChain and ChromaDB. |
+| [Egyptian Arabic Speech Recognition](https://github.com/MO7AMED3TWAN/MTC-AIC2) | We trained DeepSpeech 2 from scratch on about 80 hours of noisy film and TV audio. I led our team of four to **5th out of 120 teams**. |
 
-  <a href="https://wa.me/00201551320460" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="50" alt="WhatsApp" />
-  </a>
-
-  <a href="mailto:mo7amed3twan@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="50" alt="Gmail" />
-  </a>
-
-</div>
-
----
-
-#### Don't Miss Get Know me More by:
-
-##### 📁 Check out my [Projects Repository](https://github.com/MO7AMED3TWAN/Protofolio) for hands-on implementations.
-
-##### 📄 Check out my [Resume](https://github.com/MO7AMED3TWAN/MO7AMED3TWAN/tree/main/Resume).
----
-
-<div align="center">
-  <img src="https://media3.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" height="200" alt="coding gif" />
-</div>
-
-
-### 🛠 Tech Stack & Tools:
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" alt="Python" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="50" alt="Pandas" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="50" alt="NumPy" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="50" alt="Jupyter" />
-
-  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="40" height="40"/>
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="50" alt="Docker" />
-
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="50" alt="TensorFlow" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" height="50" alt="Keras" />
-
-  <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/PyTorch_logo_icon.svg" height="50" alt="Pytorch" />
-  
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" height="50" alt="Scikit-Learn" />
-
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/ChatGPT-Logo.svg/250px-ChatGPT-Logo.svg.png" height="50" alt="ChatGPT" />
-
-  <img src="https://huggingface.co/front/assets/huggingface_logo.svg" height="50" alt="Hugging Face" />
-
-  <img src="https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/light/ollama.png" height="50" alt="Meta" />
-
-  <img src="https://upload.wikimedia.org/wikipedia/commons/6/69/Qwen_logo.svg" height="50" alt="QWEN" />
-
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/DeepSeek_logo.svg/1920px-DeepSeek_logo.svg.png" height="50" alt="DEEPSEEK" />
-</div>
-
----
-
-<div align="center">
-  <h4>🐍 Watch my contribution graph grow:</h4>
-  <img src="https://raw.githubusercontent.com/Mo7amed3twan/Mo7amed3twan/output/snake.svg" alt="Snake animation" />
-</div>
+**Certifications** · HCIP-Cloud Service, Solutions Architect · HCIP-AI
