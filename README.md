@@ -34,9 +34,9 @@ These are experiment plans. Each brief lays out the first test and how I'll judg
 
 | Lab | First question |
 | --- | --- |
-| [Cloud AI Architecture](./labs/cloud-ai-architecture-lab/) | At what traffic level does a dedicated GPU cost less than a model API? |
-| [AI Agents](./labs/ai-agent-lab/) | A booking went through but the tool timed out. Will the agent book twice? |
-| [Arabic NLP](./labs/arabic-nlp-lab/) | Can a search for **النت فصل تاني** find a formal Arabic troubleshooting guide? |
+| [Cloud AI Architecture](https://github.com/MO7AMED3TWAN/cloud-ai-architecture-lab/) | At what traffic level does a dedicated GPU cost less than a model API? |
+| [AI Agents](https://github.com/MO7AMED3TWAN/ai-agent-lab/) | A booking went through but the tool timed out. Will the agent book twice? |
+| [Arabic NLP](https://github.com/MO7AMED3TWAN/arabic-nlp-lab/) | Can a search for **النت فصل تاني** find a formal Arabic troubleshooting guide? |
 
 ## Tools I use
 
