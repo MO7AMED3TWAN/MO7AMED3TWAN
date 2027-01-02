@@ -1,4 +1,4 @@
-<a href="https://www.3twan.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/mohamed-atwan.jpg"><img src="./assets/atwan.webp" width="100%" alt="Mohamed Atwan — AI & Cloud Solution Architect · Cairo, Egypt"></picture></a>
+<a href="https://www.3twan.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/mohamed-atwan.jpg"><img src="./assets/atwan-hd.webp" width="100%" alt="Mohamed Atwan — AI & Cloud Solution Architect · Cairo, Egypt"></picture></a>
 
 <p align="center">
   <a href="https://www.3twan.com/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
