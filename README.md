@@ -1,39 +1,53 @@
-<p align="right" dir="rtl">السلام عليكم ورحمة الله وبركاته 👋</p>
+<a href="https://www.3twan.com/"><img src="./assets/mohamed-atwan.jpg" width="100%" alt="Mohamed Atwan — AI & Cloud Solution Architect · Cairo, Egypt"></a>
 
-# Mohamed Atwan · محمد عطوان
+<p align="center">
+  <a href="https://www.3twan.com/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.3twan.com/Mohamed_Atwan_Master_CV.pdf">CV</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/mo7amed3twan/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:Mo7amed3twan@gmail.com">Email</a> &nbsp; · &nbsp;
+  <a href="https://www.3twan.com/ar/">محمد عطوان</a>
+</p>
 
-**AI & Cloud Solution Architect at Huawei Cloud** · Cairo, Egypt · Open to relocation
+I'm Mohamed Atwan, an AI & Cloud Solution Architect at **Huawei Cloud** in Cairo. I work with customers to test a design on their own workload before they commit to it.
 
-I help engineering teams decide where to run AI models and web applications. At Huawei Cloud, I work with customers to define what success looks like, test the design against a real workload and estimate operating costs. My engineering background is in AI agents, Arabic search and speech recognition.
+One of those tests ran for a month. We kept the customer's AI agent in place and compared Huawei Cloud MaaS with the Anthropic API. By the end, the trial had processed **about 450 million tokens** and helped us win the contract.
 
-[Portfolio](https://www.3twan.com/) · [نبذة بالعربية](https://www.3twan.com/ar/) · [CV (PDF)](https://www.3twan.com/Mohamed_Atwan_Master_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/mo7amed3twan/) · [Email](mailto:Mo7amed3twan@gmail.com)
+[More about my work at Huawei Cloud](https://www.3twan.com/experience/) · [خبرتي في هواوي كلاود](https://www.3twan.com/ar/experience/)
 
-## Cloud and AI at Huawei
+## Building for Arabic
 
-- **Model APIs** — I compared Huawei Cloud MaaS with the Anthropic API inside a customer’s existing AI agent. The month-long trial processed about **450 million tokens** and helped secure a contract.
-- **Web infrastructure** — I built a proof of concept in **one week** with cloud servers, a managed relational database and a web application firewall. The customer moved the site into production on Huawei Cloud.
-- **Cloud costs** — I identified **30–40% potential savings** on selected workloads by reviewing resource sizing and pricing, then checked costs after deployment.
+### Egyptian speech recognition &nbsp; · &nbsp; 5th of 120 teams
 
-[My work at Huawei Cloud](https://www.3twan.com/experience/) · [خبرتي في هواوي كلاود](https://www.3twan.com/ar/experience/)
+The audio came from Egyptian films and TV. A line of dialogue might have a soundtrack playing underneath it, or another actor talking over it. I prepared **50,000 samples from 80 hours of audio** and trained a 26.6M-parameter DeepSpeech 2 model from scratch. I led our four-person team at MTC-AIC2.
 
-## Arabic NLP projects
+[Code and notebooks](https://github.com/MO7AMED3TWAN/MTC-AIC2) · [Case study](https://www.3twan.com/projects/arabic-asr/) · [بالعربي](https://www.3twan.com/ar/projects/arabic-asr/)
 
-### Egyptian Arabic speech recognition
+### Arabic Hadith Assistant &nbsp; · &nbsp; Graduation project
 
-How do you transcribe dialogue when music and background noise compete with the speakers? I led a team of four to **5th place out of 120 teams at MTC-AIC2**. I prepared about 50,000 samples from 80 hours of Egyptian film and TV audio and trained a 26.6M-parameter DeepSpeech 2 model from scratch.
+You might remember the meaning of a hadith and only a few of its words. Our demo let you ask in Arabic and read the passages behind the answer. I led a team of seven. We used GATE-AraBERT for embeddings, ChromaDB for retrieval and LangChain to put the pieces together.
 
-[Code and notebooks](https://github.com/MO7AMED3TWAN/MTC-AIC2) · [Speech recognition case study](https://www.3twan.com/projects/arabic-asr/) · [التعرّف على الكلام المصري](https://www.3twan.com/ar/projects/arabic-asr/)
+[Project files](https://github.com/MO7AMED3TWAN/Protofolio/tree/main/Graduation%20Project%20) · [Case study](https://www.3twan.com/projects/hadith-ai/) · [بالعربي](https://www.3twan.com/ar/projects/hadith-ai/)
 
-### Arabic Hadith Assistant
+## On my workbench
 
-How do you find a passage when you remember its meaning but not its exact words? I led a seven-person team building an Arabic question-answering assistant. Our retrieval demo used GATE-AraBERT, LangChain and ChromaDB to show the source passages alongside each answer. I also supervised separate LoRA and QLoRA experiments with Qwen2.5.
+These are experiment plans. Each brief lays out the first test and how I'll judge the result.
 
-[Project files](https://github.com/MO7AMED3TWAN/Protofolio/tree/main/Graduation%20Project%20) · [Retrieval case study](https://www.3twan.com/projects/hadith-ai/) · [البحث الدلالي في الحديث](https://www.3twan.com/ar/projects/hadith-ai/)
+| Lab | First question |
+| --- | --- |
+| [Cloud AI Architecture](./labs/cloud-ai-architecture-lab/) | At what traffic level does a dedicated GPU cost less than a model API? |
+| [AI Agents](./labs/ai-agent-lab/) | A booking went through but the tool timed out. Will the agent book twice? |
+| [Arabic NLP](./labs/arabic-nlp-lab/) | Can a search for **النت فصل تاني** find a formal Arabic troubleshooting guide? |
+
+## Tools I use
+
+<img src="./assets/huawei.svg" width="18" alt=""> &nbsp; **Cloud** &nbsp; Huawei Cloud · MaaS · ECS · RDS · WAF<br>
+<img src="./assets/python.svg" width="18" alt=""> &nbsp; **AI engineering** &nbsp; Python · TensorFlow · Hugging Face · ChromaDB<br>
+<img src="./assets/git.svg" width="18" alt=""> &nbsp; **Development & automation** &nbsp; Git · LangChain · Dify · n8n
+
+**Certifications** &nbsp; HCIP-Cloud Service, Solutions Architect · HCIP-AI
 
 ## Engineering notes
 
-- [When should a chatbot become an AI agent?](https://www.3twan.com/blog/agentic-ai/) · [متى تحتاج إلى وكيل ذكاء اصطناعي؟](https://www.3twan.com/ar/blog/agentic-ai/)
 - [What should a cloud AI proof of concept prove?](https://www.3twan.com/blog/cloud-ai-proof-of-concept/)
+- [When should a chatbot become an AI agent?](https://www.3twan.com/blog/agentic-ai/) · [بالعربي](https://www.3twan.com/ar/blog/agentic-ai/)
 - [How to test Egyptian Arabic speech recognition](https://www.3twan.com/blog/egyptian-arabic-speech/)
-
-**Certifications** · HCIP-Cloud Service, Solutions Architect · HCIP-AI
